@@ -1,6 +1,6 @@
 # ajandam_app
 
-A new Flutter project.
+Günlük,haftalık ve aylık olanlarımı kontrol etmek için tasarladığım uygulamam.
 
 ## Getting Started
 
