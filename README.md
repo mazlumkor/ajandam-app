@@ -1,6 +1,6 @@
 # ajandam_app
 
-Günlük,haftalık ve aylık olanlarımı kontrol etmek için tasarladığım uygulamam.
+Günlük,haftalık ve aylık planlarımı kontrol etmek için tasarladığım uygulamam.
 
 ## Getting Started
 
